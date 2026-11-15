@@ -1,11 +1,11 @@
 from config.common.config import *
 from pathlib import Path
 
-MARGIN_OFFSET: int = 60
+MARGIN_OFFSET: int = 150
 MAX_FRAME_GAP: int = 15 
 OFFSET_CAMERA_UNO: int | None = None
 OFFSET_CAMERA_DUE: int | None = None
-FORCE_FLASH_DETECTION: bool = True
+FORCE_FLASH_DETECTION: bool = False
 FLOW_FILTER: int = 55
 BLUR_FILTER: int = 55
 ANALYSIS_SCALE: float = 0.5
